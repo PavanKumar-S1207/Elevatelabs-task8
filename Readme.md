@@ -73,9 +73,7 @@ A **Virtual Private Network (VPN)** encrypts your internet connection and routes
 ---
 
 ##  Screenshots
-| Description | Screenshot |
-|--------------|-------------|
-| IP after connecting to VPN | ![VPN Connected – IP Changed](./ea21aa46-1ea2-4543-bb62-9f2cccc1196f.png) |
+Refer 'Screenshots' folder for screenshots of the results of using a vpn 
 
 ---
 
